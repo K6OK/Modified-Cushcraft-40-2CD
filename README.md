@@ -17,7 +17,7 @@ The stock OEM coils use closely wound enameled wire on a solid form:
 | ESR             | 1.5 ohm                  |
 | Q (theoretical) | ~ 295                    |
 
-![Figure 1: OEM stock loading coils](images/figure-1-oem-loading-coils.jpg)
+![Figure 1: OEM stock loading coils](images/figure-1-oem-loading-coils.png)
 
 *Figure 1: OEM stock loading coils*
 
@@ -25,7 +25,7 @@ In general, a loading coil for an HF antenna should have a L/D ratio between 0.5
 
 I wanted a lightweight homebrew coil that was cheap, easy to make, and require the least modifications to the rest of the antenna structure. I know the optimum solutions is to use 0.25-in copper brake line or similar air coil, but that requires considerable fabrication. So I came up with this compromise:
 
-![Figure 2: Homebrew lightweight higher Q loading coil](images/figure-2-homebrew-coil.jpg)
+![Figure 2: Homebrew lightweight higher Q loading coil](images/figure-2-homebrew-coil.png)
 
 *Figure 2: Homebrew lightweight higher Q loading coil*
 
@@ -85,7 +85,7 @@ The feedpoint was upgraded by adding a plate and Stauff clamps. Not visible but 
 
 *Figure 5: Element support truss*
 
-![Figure 6: Feedpoint strengthened using a plate and Stauff clamps. Two aluminum angle struts were added to provide truss support with ropes.](images/figure-6-feedpoint.jpg)
+![Figure 6: Feedpoint strengthened using a plate and Stauff clamps. Two aluminum angle struts were added to provide truss support with ropes.](images/figure-6-feedpoint.png)
 
 *Figure 6: Feedpoint strengthened using a plate and Stauff clamps. Two aluminum angle struts were added to provide truss support with ropes.*
 
