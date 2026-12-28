@@ -23,7 +23,7 @@ The stock OEM coils use closely wound enameled wire on a solid form:
 
 In general, a loading coil for an HF antenna should have a L/D ratio between 0.5 and 2, use large conductors and have turns spaced roughly twice the wire diameter. This will increase the magnetic field coupling, reduce stray capacitance, reduce resistance losses and result in a higher Q.
 
-I wanted a lightweight homebrew coil that was cheap, easy to make, and require the least modifications to the rest of the antenna structure. I know the optimum solutions is to use 0.25-in copper brake line or similar air coil, but that requires considerable fabrication. So I came up with this compromise:
+The best solutions are the W6NL Moxon or to make air coils out of 0.25-in copper brake line, but both of those require considerable material and fabrication. I wanted something cheap, easy and lightweight while leaving most of the original antenna intact.  So I came up with this compromise:
 
 ![Figure 2: Homebrew lightweight higher Q loading coil](images/figure-2-homebrew-coil.png)
 
@@ -45,7 +45,7 @@ I wanted a lightweight homebrew coil that was cheap, easy to make, and require t
 - I opted for aluminum wire because it’s light and eliminates the copper-to-Al corrosion issue.
 - The 9 AWG alum wire has ~ 25% less DC resistance vs the 14 AWG copper it replaced.
 - “Craft” wire is easy to form and bend, but once bent, holds its shape.
-- The pipe is NOT 3.5 in (not 4.0 in) Sched 40 sprinkler pipe – too heavy, has 0.23 in thick walls. Dielectric losses is a function of wall thickness.
+- The pipe is NOT 3.5 in (nominal 4.0 in) Sched 40 sprinkler pipe – too heavy, has 0.23 in thick walls. Dielectric losses is a function of wall thickness.
 - The factory coils were unwound and the bare OEM 0.5 in fiberglass rod is kept as is. The new coil assembly is bolted to it.
 - The rectangular cut-outs (one each side) are there to reduce wind lift and drag.
 
