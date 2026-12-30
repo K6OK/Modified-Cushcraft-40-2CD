@@ -1,4 +1,4 @@
-# Modified 2-Element 40 Meter Beam (Cushcraft 40-2CD)
+# Modified 2-Element 40 Meter Yagi (Cushcraft 40-2CD)
 
 Ham radio DIY project detailing modifications to a **Cushcraft 40-2CD** 2-element 40-meter (7 MHz) HF Yagi beam antenna. Installed at 65 ft on a Rohn 25G tower, this modification replaces the stock loading coils for improved efficiency. Also improvements to boom/element connections to increase high-wind survivability.
 
