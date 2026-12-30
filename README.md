@@ -1,6 +1,8 @@
-# A Modified 2-Element 40 Meter Beam (Cushcraft 40-2CD)
+# Modified 2-Element 40 Meter Beam (Cushcraft 40-2CD)
 
-In 2016 I purchased a well-worn Cushcraft 40-2CD. I cleaned up the stock loading coils and replaced rusty hardware, then installed it at 65 ft on a Rohn 25 tower. After using it in its stock configuration I decided to make two improvements: replace the stock loading coils and make it more wind resistant.
+Ham radio DIY project detailing modifications to a **Cushcraft 40-2CD** 2-element 40-meter (7 MHz) HF Yagi beam antenna. Installed at 65 ft on a Rohn 25G tower, this modification replaces the stock loading coils for improved efficiency. Also improvements to boom/element connections to increase high-wind survivability.
+
+In 2016 I purchased a well-worn 40-2CD. I cleaned up the stock loading coils and replaced rusty hardware and installed it. After using it in its stock configuration I decided to make two improvements: replace the stock loading coils and make it more wind resistant.
 
 ## Loading coils
 
